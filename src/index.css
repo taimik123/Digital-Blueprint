@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #060a18;
+  color: #f4f5f7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(224, 177, 58, 0.35);
+  color: #fff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a1228;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #c6941f, #0f1b3d);
+  border-radius: 999px;
+}
+
+@layer components {
+  .container-funnel {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .btn-gold {
+    @apply relative inline-flex items-center justify-center gap-3 rounded-2xl bg-gradient-to-b from-gold-400 to-gold-600 px-8 py-4 text-base font-extrabold uppercase tracking-wide text-navy-950 shadow-gold transition-all duration-300 hover:from-gold-300 hover:to-gold-500 hover:shadow-glow active:translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-gold-lg {
+    @apply btn-gold px-10 py-5 text-lg sm:text-xl;
+  }
+
+  .field-label {
+    @apply mb-2 block text-xs font-bold uppercase tracking-[0.18em] text-gold-300/90;
+  }
+
+  .field-input {
+    @apply w-full rounded-xl border border-white/10 bg-navy-950/60 px-4 py-3.5 text-base text-white placeholder:text-white/35 outline-none transition focus:border-gold-500/70 focus:ring-2 focus:ring-gold-500/25;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-2 rounded-full border border-gold-500/30 bg-gold-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-gold-300;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-extrabold leading-tight text-white sm:text-4xl md:text-5xl;
+  }
+
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.25em] text-gold-400;
+  }
+
+  .card-dark {
+    @apply rounded-3xl border border-white/10 bg-gradient-to-b from-navy-800/80 to-navy-950/80 backdrop-blur;
+  }
+
+  .card-cream {
+    @apply rounded-3xl border border-gold-500/20 bg-cream-50 text-navy-900;
+  }
+
+  .gold-divider {
+    @apply mx-auto h-1.5 w-24 rounded-full bg-gradient-to-r from-transparent via-gold-500 to-transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-gradient-gold {
+    background: linear-gradient(120deg, #f5d98a, #ecc757 40%, #c6941f 75%, #f5d98a);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 6s linear infinite;
+  }
+  .bg-grain {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 4px 4px;
+  }
+  .bg-radial-gold {
+    background: radial-gradient(60% 60% at 50% 0%, rgba(224, 177, 58, 0.18), transparent 70%);
+  }
+  .shadow-inner-gold {
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+}
