@@ -1,232 +1,394 @@
 /**
- * Digital Income Blueprint — Funnel Configuration
+ * Digital Wealth Vault — Funnel Configuration
  * --------------------------------------------------------------
- * Edit this file to change every piece of copy, pricing, testimonials,
- * Meta Pixel ID, member count, etc. across the entire funnel.
+ * Edit this file to change the copy, pricing, testimonials,
+ * Meta Pixel ID, member count and other funnel information.
  */
 
 export const funnelConfig = {
   brand: {
-    name: 'Digital Income Blueprint',
-    tagline: 'A flexible digital business system built around your life.',
+    name: 'Digital Wealth Vault',
+    tagline:
+      'A flexible digital business system built around your life.',
     communityMembers: 46000,
     communityLabel: '46,000+ members',
-    supportEmail: 'support@digitalincomeblueprint.com',
+    supportEmail: 'support@digitalwealthvault.com',
   },
 
   /**
-   * Meta (Facebook) Pixel — placeholder ID only.
-   * Replace with your real Pixel ID before launching ads.
+   * Meta (Facebook) Pixel.
+   * Replace this placeholder with your real Pixel ID before launching ads.
    */
   metaPixelId: 'YOUR_META_PIXEL_ID',
 
   /**
-   * Open Graph / social share metadata (used in index.html + share image).
+   * Social sharing information.
    */
   social: {
-    title: 'Discover the Digital Income Blueprint',
+    title: 'Discover Digital Wealth Vault',
     description:
-      'See how over 46,000 members are exploring digital marketing, artificial intelligence, digital products, automation, and flexible online business systems.',
+      'Explore digital marketing, artificial intelligence, digital products, automation and flexible online business systems.',
     shareImageUrl: '/og-image.svg',
     shareImageWidth: 1200,
     shareImageHeight: 630,
   },
 
-  /** Stage 1 — lead-capture page copy */
+  /**
+   * Stage 1 — Lead-capture page
+   */
   landing: {
-    /** Official promotional introduction video (YouTube).
-     * Shown prominently beneath the hero headline + CTA. Autoplays muted;
-     * falls back to a "Watch Introduction" button if autoplay is blocked. */
     introVideoUrl: 'https://youtu.be/okj9mfTGsng',
-    introVideoTitle: 'Digital Wealth Vault × The Digital Income Blueprint',
+    introVideoTitle:
+      'Digital Wealth Vault × The Digital Income Blueprint',
     introWatchLabel: 'Watch Introduction',
+
     attentionLine:
-      'For working parents, stay-at-home parents, employees, job seekers, students & beginners looking for flexible online business opportunities.',
-    headline: 'Build a Flexible Digital Business Around Your Family, Work & Life.',
+      'For working parents, stay-at-home parents, employees, job seekers, students and beginners looking for flexible online business opportunities.',
+
+    headline:
+      'Build a Flexible Digital Business Around Your Family, Work and Life.',
+
     supporting:
-      'Get the free Digital Income Blueprint — step-by-step training, ready-to-sell digital products, automation, and AI tools you can run from your phone in a few focused hours a week.',
+      'Get the free Digital Income Blueprint and discover practical training, digital business resources, automation systems and AI tools you can use to build an online business from your phone or computer.',
+
     bullets: [
-      'No experience or big audience required',
-      'Works alongside a job, parenting, or studies',
-      'Built on automation + AI — not cold calling',
+      'No previous experience or large audience required',
+      'Designed to work alongside employment, parenting or studies',
+      'Powered by digital systems, automation and AI tools',
     ],
+
     privacyLine: 'We respect your privacy. No spam.',
+
     submitLabel: 'YES, SEND ME THE BLUEPRINT NOW',
+
     stickyCtaLabel: 'Send Me The Blueprint',
-    successMessage: 'Your blueprint is on the way — check your inbox!',
+
+    successMessage:
+      'Your blueprint is ready. Continue to the presentation.',
+
     offerPreview: [
-      'The Digital Income Blueprint (PDF guide)',
-      'A step-by-step video lesson',
-      'AI prompt library & templates',
-      'Digital product covers ready to sell',
+      'The Digital Income Blueprint',
+      'Step-by-step video presentation',
+      'AI business resources and templates',
+      'Digital marketing and business systems',
     ],
   },
 
-  /** Stage 2 — video sales presentation */
+  /**
+   * Stage 2 — Video sales presentation
+   */
   presentation: {
     welcomeHeading: 'Welcome — Your Free Blueprint Is Ready',
-    videoEmbedUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+
+    videoEmbedUrl:
+    'https://www.youtube.com/embed/okj9mfTGsng',
+
     videoPoster:
       'https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=1280',
+
     pdfUrl: '#download-blueprint-pdf',
+
     downloadLabel: 'Download The Blueprint PDF',
+
     howItWorks: [
       {
         step: '01',
-        title: 'Pick your digital product',
-        body: 'Choose from a library of ready-made digital products — templates, guides, planners, AI prompt packs — all crafted to sell online.',
+        title: 'Choose your digital business direction',
+        body:
+          'Identify a practical digital product, service or online business model that matches your interests, skills and target audience.',
       },
       {
         step: '02',
-        title: 'Set up your automated funnel',
-        body: 'Plug your product into the simple funnel template. Automation handles delivery, follow-up emails, and payment confirmation.',
+        title: 'Build your digital business system',
+        body:
+          'Use structured business resources, planning systems, sales pages and marketing tools to prepare your online offer.',
       },
       {
         step: '03',
-        title: 'Promote with AI + organic reach',
-        body: 'Use the included AI prompt resources to write posts, ads, and emails in minutes. Share across social platforms — no paid ads required.',
+        title: 'Promote using AI and digital marketing',
+        body:
+          'Use AI-assisted content, social media strategies, email marketing and customer-attraction systems to reach the right audience.',
       },
       {
         step: '04',
-        title: 'Earn from direct sales',
-        body: 'When someone buys through your funnel, you keep the revenue from the direct sales you complete — according to your licence terms.',
+        title: 'Generate revenue from direct sales',
+        body:
+          'Sell your approved digital products, services or licensed resources and retain the revenue from the direct sales you complete.',
       },
     ],
+
     whatsIncluded: [
-      { title: 'Digital Product Library', desc: 'Done-for-you guides, templates & planners you can sell today.', icon: 'Package' },
-      { title: 'AI Prompt Resources', desc: '100+ prompts for content, emails, ads & product ideas.', icon: 'Sparkles' },
-      { title: 'Automation Templates', desc: 'Funnel, email & delivery blueprints that run on autopilot.', icon: 'Workflow' },
-      { title: 'Step-by-Step Video Training', desc: 'Beginner-friendly lessons you can follow on your phone.', icon: 'PlayCircle' },
-      { title: 'Community Access', desc: 'Join 46,000+ members learning and sharing daily.', icon: 'Users' },
-      { title: 'Reseller & Commercial Rights', desc: 'Sell eligible products and keep 100% of direct sales revenue.', icon: 'BadgeCheck' },
+      {
+        title: 'Digital Business Resource Library',
+        desc:
+          'Premium guides, practical systems, templates and implementation resources.',
+        icon: 'Package',
+      },
+      {
+        title: 'AI Business Prompt Library',
+        desc:
+          'Practical prompts for content, marketing, sales, emails and business ideas.',
+        icon: 'Sparkles',
+      },
+      {
+        title: 'Business Automation Systems',
+        desc:
+          'Sales funnel, customer follow-up and digital-delivery frameworks.',
+        icon: 'Workflow',
+      },
+      {
+        title: 'Step-by-Step Training',
+        desc:
+          'Beginner-friendly guidance designed to help you implement each system.',
+        icon: 'PlayCircle',
+      },
+      {
+        title: 'Business Community Access',
+        desc:
+          'Connect with other creators and entrepreneurs building digital businesses.',
+        icon: 'Users',
+      },
+      {
+        title: 'Commercial and Reseller Licences',
+        desc:
+          'Selected packages include commercial or reseller permissions.',
+        icon: 'BadgeCheck',
+      },
     ],
+
     productExamples: [
-      { title: 'AI Prompt Vault', price: 'Sold at $49', cover: 'prompt-vault' },
-      { title: 'Faceless Content Kit', price: 'Sold at $39', cover: 'content-kit' },
-      { title: 'Digital Planner Bundle', price: 'Sold at $27', cover: 'planner-bundle' },
-      { title: 'Email Automation Pack', price: 'Sold at $59', cover: 'email-pack' },
+      {
+        title: 'AI Prompt Vault',
+        price: 'Included Resource',
+        cover: 'prompt-vault',
+      },
+      {
+        title: 'Faceless Content Kit',
+        price: 'Included Resource',
+        cover: 'content-kit',
+      },
+      {
+        title: 'Digital Planner Bundle',
+        price: 'Included Resource',
+        cover: 'planner-bundle',
+      },
+      {
+        title: 'Email Automation Pack',
+        price: 'Included Resource',
+        cover: 'email-pack',
+      },
     ],
+
     memberStories: [
-      { name: 'Aisha M.', role: 'Mum of 2, UK', quote: 'I made my first sale within a week — around naptime.', avatar: 'aisha' },
-      { name: 'Daniel R.', role: 'Full-time employee, US', quote: 'The AI prompts saved me hours. I run my funnel on lunch breaks.', avatar: 'daniel' },
-      { name: 'Priya S.', role: 'Student, India', quote: 'No audience, no problem. The templates did the heavy lifting.', avatar: 'priya' },
+      {
+        name: 'Aisha M.',
+        role: 'Mum of 2, UK',
+        quote:
+          'The structured resources helped me understand how to organise my first digital offer.',
+        avatar: 'aisha',
+      },
+      {
+        name: 'Daniel R.',
+        role: 'Full-time employee, US',
+        quote:
+          'The AI tools and business templates helped me save hours of planning and writing.',
+        avatar: 'daniel',
+      },
+      {
+        name: 'Priya S.',
+        role: 'Student, India',
+        quote:
+          'The step-by-step system made digital business feel much easier to understand.',
+        avatar: 'priya',
+      },
     ],
   },
 
-  /** Stage 2 — packages */
+  /**
+   * Stage 2 — Package pricing
+   */
   packages: [
     {
       id: 'starter',
       name: 'Starter Blueprint',
-      price: 30,
-      priceLabel: 'US$30',
-      tagline: 'Everything you need to launch your first digital product.',
+      price: 49,
+      priceLabel: 'US$49',
+
+      tagline:
+        'Perfect for beginners ready to launch their first digital income stream.',
+
       color: 'slate',
+
       features: [
-        'Digital Product Library (10 products)',
-        'Beginner video training (5 lessons)',
-        'Basic funnel template',
-        'Community access',
-        'Personal-use licence',
+        'Complete Digital Business Blueprint',
+        'AI Business Prompt Library',
+        'Ready-to-Use Digital Product Collection',
+        'Business Planning System',
+        'Sales Page Templates',
+        'Social Media Marketing Guide',
+        'Personal Business Licence',
       ],
-      licence: 'Personal-use licence — for your own learning and use only. No resale rights.',
+
+      licence:
+        'Personal Business Licence — designed for individuals who want to build and operate their own digital business using the included resources. The original Digital Wealth Vault materials may not be resold, shared or redistributed.',
+
       reseller: false,
+
       badge: null,
     },
+
     {
       id: 'creator',
       name: 'Creator Blueprint',
-      price: 100,
-      priceLabel: 'US$100',
-      tagline: 'For creators ready to publish and sell their own products.',
+      price: 149,
+      priceLabel: 'US$149',
+
+      tagline:
+        'Everything in Starter, plus the complete creator toolkit to build, market and sell with confidence.',
+
       color: 'gold',
+
       features: [
-        'Digital Product Library (30 products)',
-        'Full video training (20+ lessons)',
-        'Advanced funnel + email automation',
-        'AI prompt starter pack (50 prompts)',
-        'Community + weekly Q&A',
-        'Commercial licence',
+        'Everything in Starter Blueprint',
+        'Commercial Business Licence',
+        'Faceless Content Business System',
+        'Email Marketing System',
+        'Sales Funnel Templates',
+        'Content Creation Toolkit',
+        'Branding Resources',
+        'Customer Attraction Strategies',
+        'AI Marketing Workflows',
+        'Creator Community Access',
       ],
+
       licence:
-        'Commercial licence — create, modify, and sell your own digital products built from the library. You keep 100% of your direct sales revenue.',
+        'Commercial Business Licence — create, customise and sell your own original digital products using the included strategies, systems and permitted resources. The original Digital Wealth Vault package may not be resold unless specifically authorised.',
+
       reseller: false,
+
       badge: 'Most Popular',
     },
+
     {
       id: 'business',
       name: 'Business Blueprint',
-      price: 300,
-      priceLabel: 'US$300',
-      tagline: 'Resell eligible licensed packages and keep the revenue.',
+      price: 299,
+      priceLabel: 'US$299',
+
+      tagline:
+        'Built for entrepreneurs ready to turn digital products into a serious online business.',
+
       color: 'emerald',
+
       features: [
         'Everything in Creator Blueprint',
-        'Digital Product Library (60+ products)',
-        'Full AI prompt vault (200+ prompts)',
-        'Done-for-you funnel + ad templates',
-        'Priority community + monthly coaching',
-        'Reseller licence (eligible packages)',
+        'Reseller Business Licence',
+        'Business Automation System',
+        'Digital Product Launch Framework',
+        'Lead Generation Toolkit',
+        'Client Acquisition Resources',
+        'Sales Copy Library',
+        'High-Converting Marketing Templates',
+        'Business Growth Strategies',
+        'Priority Support',
       ],
+
       licence:
-        'Reseller licence — qualifying members may sell eligible licensed packages at the approved retail price and retain revenue from direct sales they personally complete, according to the licence terms.',
+        'Business Reseller Licence — qualifying members may promote and sell approved eligible Digital Wealth Vault resources according to the reseller licence terms and retain the revenue from their direct sales.',
+
       reseller: true,
+
       badge: 'Reseller Rights',
     },
+
     {
       id: 'premium',
       name: 'Premium Blueprint',
-      price: 900,
-      priceLabel: 'US$900',
-      tagline: 'Full reseller rights + premium coaching and support.',
+      price: 499,
+      priceLabel: 'US$499',
+
+      tagline:
+        'The complete Digital Wealth Vault Business Ecosystem.',
+
       color: 'navy',
+
       features: [
         'Everything in Business Blueprint',
-        'Full product library + future releases',
-        'Priority 1:1 onboarding call',
-        'Private mentor channel',
-        'White-label funnel branding',
-        'Premium reseller licence (all eligible packages)',
+        'Premium Business and Reseller Licence',
+        'Complete Digital Wealth Vault Library',
+        'Business Scaling Framework',
+        'Premium Automation Suite',
+        'Advanced AI Marketing Systems',
+        'High-Ticket Sales Strategies',
+        'Premium Business Templates',
+        'Private Mastermind Community',
+        'Priority Support',
+        'Exclusive Business Resources',
       ],
+
       licence:
-        'Premium reseller licence — qualifying members may sell all eligible licensed packages at the approved retail price and retain revenue from direct sales they personally complete, according to the licence terms.',
+        'Premium Business and Reseller Licence — provides the highest level of approved access, business resources and reseller privileges within the Digital Wealth Vault ecosystem, subject to the complete licence terms.',
+
       reseller: true,
-      badge: 'Full Reseller',
+
+      badge: 'Ultimate Access',
     },
   ],
 
+  /**
+   * Frequently asked questions
+   */
   faqs: [
     {
-      q: 'Do I need any experience or a big audience?',
-      a: 'No. The Blueprint is designed for complete beginners. The video training walks you through every step, and the templates + AI prompts do the heavy lifting — no existing audience required.',
+      q: 'Do I need experience or a large audience?',
+      a:
+        'No. Digital Wealth Vault is designed to support beginners. The training and resources guide you through the process of selecting, building, marketing and selling a digital offer.',
     },
     {
-      q: 'How much time does this take each week?',
-      a: 'Most members start with 30–60 focused minutes a day. Because the funnels are automated, most of the work is upfront setup; after that, your system runs on autopilot.',
+      q: 'How much time will I need?',
+      a:
+        'The time required depends on your business goals and schedule. You can work through the system at your own pace and build around employment, parenting, studies or other responsibilities.',
     },
     {
-      q: 'What are digital products and what do I actually sell?',
-      a: 'Digital products are downloadable guides, templates, planners, and AI prompt packs. You sell access to them through your funnel — no inventory, no shipping, no overhead.',
+      q: 'What are digital products?',
+      a:
+        'Digital products are resources delivered electronically, such as guides, templates, planners, prompt libraries, training materials and business toolkits.',
     },
     {
-      q: 'What does "reseller rights" actually mean?',
-      a: 'On Business and Premium packages, qualifying members may sell eligible licensed packages at the approved retail price and retain revenue from the direct sales they personally complete, according to the licence terms. You are responsible for running your own sales activity.',
+      q: 'What does a commercial licence mean?',
+      a:
+        'A commercial licence allows you to use approved resources and systems to create and sell your own original products or business materials, subject to the applicable licence terms.',
     },
     {
-      q: 'Is this a get-rich-quick scheme?',
-      a: 'No. This is an educational and licensing program. Building a real online income takes consistent effort. We share what works, but your results depend on your own effort and market conditions — see the Earnings Disclaimer.',
+      q: 'What do reseller rights mean?',
+      a:
+        'Reseller rights allow qualifying Business and Premium members to sell specifically approved eligible resources according to the applicable reseller licence terms.',
     },
     {
-      q: 'How do I get paid?',
-      a: 'You connect your own payment processor (e.g. Stripe, PayPal) to your funnel. Direct sales you complete are paid directly to you, according to your licence terms.',
+      q: 'Is this a guaranteed-income programme?',
+      a:
+        'No. Digital Wealth Vault provides education, resources and licensing opportunities. Business results depend on your effort, implementation, skills, audience and market conditions.',
     },
     {
-      q: 'What if I am not happy?',
-      a: 'Every package comes with a 14-day satisfaction guarantee. If you are not satisfied, contact support within 14 days of purchase for a full refund of the package fee.',
+      q: 'How will customers pay me?',
+      a:
+        'You can connect an available payment provider to your own sales system. Payment-provider availability depends on your country and chosen platform.',
+    },
+    {
+      q: 'What happens after purchasing?',
+      a:
+        'After successful payment, you receive access to the materials and permissions included with your selected package.',
+    },
+    {
+      q: 'What if I am not satisfied?',
+      a:
+        'Refund eligibility is governed by the refund terms displayed during checkout. Because digital content can be accessed immediately, certain purchases may become non-refundable after access or download.',
     },
   ],
 
-  /** Stage 3 — checkout fields & labels */
+  /**
+   * Stage 3 — Checkout
+   */
   checkout: {
     fields: {
       fullName: 'Full name',
@@ -236,48 +398,120 @@ export const funnelConfig = {
       referralCode: 'Referral code (optional)',
       promoCode: 'Promo code (optional)',
     },
+
     termsLabel:
-      'I agree to the Terms and Conditions and understand this is an educational and licensing program.',
+      'I agree to the Terms and Conditions and understand that Digital Wealth Vault is an educational, business-resource and licensing programme.',
+
     licenceLabel:
-      'I accept the licence terms for the selected package and confirm I am 18 or older.',
+      'I accept the licence terms for the selected package and confirm that I am 18 years or older.',
+
     submitLabel: 'Continue to Secure Payment',
+
     paymentNote:
-      'You will be redirected to a secure payment provider to complete your purchase. No card details are stored on this site.',
+      'You will be redirected to a secure payment provider to complete your purchase. Card details are not stored on this website.',
+
     successMessage: 'Redirecting to secure payment…',
   },
 
-  /** Founder section — shown directly before the Customer Testimonials. */
+  /**
+   * Founder section
+   */
   founder: {
     photoUrl: '/founder-photo.png',
+
     name: 'Taimi K.',
+
     role: 'Founder of Digital Wealth Vault',
+
     location: 'Windhoek, Namibia',
+
     headline: "Hi, I'm Taimi K.",
+
     body: [
-      'I created Digital Wealth Vault because I believe everyone deserves the opportunity to build digital skills and create sustainable online income, regardless of where they live.',
-      'After years of learning, researching, and building digital solutions, I decided to create one complete platform that brings together AI, digital products, automation, marketing, and practical business resources in one place.',
-      'My mission is to help aspiring entrepreneurs, professionals, students, and creators build real digital skills, launch online businesses with confidence, and create opportunities that can change their future.',
+      'I created Digital Wealth Vault because I believe people should have access to practical digital skills and modern online business opportunities, regardless of where they live.',
+      'After years of learning, researching and building digital solutions, I decided to create one complete platform that brings together artificial intelligence, digital products, automation, marketing and practical business resources.',
+      'My mission is to help aspiring entrepreneurs, professionals, students and creators build valuable digital skills, launch online businesses with confidence and create new opportunities for themselves.',
     ],
+
     signature: 'Taimi K.',
   },
 
+  /**
+   * Disclaimers
+   */
   disclaimers: {
     short:
-      'Results are not typical and vary based on effort, market conditions, and many other factors. This page is an educational offer, not a guarantee of income. See the Earnings Disclaimer for full details.',
+      'Results vary according to effort, experience, implementation, audience and market conditions. Digital Wealth Vault is an educational and licensing programme and does not guarantee earnings.',
+
     earnings:
-      'Earnings Disclaimer: This program provides education, training, and licensing for digital products. Figures and testimonials shown are illustrative and are not promises of income. Your results depend on your own effort, skill, market conditions, and many other factors. There is no guarantee that you will earn any money using the techniques and ideas in these materials.',
+      'Earnings Disclaimer: Digital Wealth Vault provides educational materials, business resources, training and licensing opportunities. Any examples, testimonials or figures shown are illustrative and are not promises or guarantees of income. Your results depend on your effort, skills, implementation, audience, market conditions and other factors. There is no guarantee that you will earn money using these materials.',
   },
 
+  /**
+   * Footer
+   */
   footer: {
     links: [
-      { label: 'Terms and Conditions', href: '#terms' },
-      { label: 'Privacy Policy', href: '#privacy' },
-      { label: 'Earnings Disclaimer', href: '#earnings' },
+      {
+        label: 'Terms and Conditions',
+        href: '#terms',
+      },
+      {
+        label: 'Privacy Policy',
+        href: '#privacy',
+      },
+      {
+        label: 'Earnings Disclaimer',
+        href: '#earnings',
+      },
     ],
-    copyright: '© {year} Digital Income Blueprint. All rights reserved.',
+
+    copyright:
+      '© {year} Digital Wealth Vault. All rights reserved.',
   },
 } as const;
 
+/**
+ * Standalone AI Prompt Vault checkout product.
+ *
+ * This remains available in case another part of the website imports it.
+ * The Presentation Page no longer sells this product separately.
+ */
+export const promptVaultPackage = {
+  id: 'ai-prompt-vault',
+
+  name: 'AI Prompt Vault',
+
+  price: 49,
+
+  priceLabel: 'US$49',
+
+  tagline:
+    'A practical collection of ready-to-use AI business prompts.',
+
+  color: 'navy',
+
+  features: [
+    'Ready-to-use AI business prompts',
+    'Content and social-media prompts',
+    'Digital product and business ideas',
+    'Email and marketing copy prompts',
+    'Beginner-friendly instructions',
+    'Instant digital access after purchase',
+  ],
+
+  licence:
+    'Personal-use licence — for your own learning, content creation and business use. The original vault may not be resold, shared or redistributed.',
+
+  reseller: false,
+
+  badge: 'Digital Resource',
+} as const;
+
 export type FunnelConfig = typeof funnelConfig;
-export type Package = (typeof funnelConfig.packages)[number];
+
+export type Package =
+  | (typeof funnelConfig.packages)[number]
+  | typeof promptVaultPackage;
+
 export type FAQ = (typeof funnelConfig.faqs)[number];

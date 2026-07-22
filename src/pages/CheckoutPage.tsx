@@ -11,6 +11,7 @@ import {
   Mail,
   User,
   BadgeCheck,
+  ArrowRight,
 } from 'lucide-react';
 import { funnelConfig, type Package as Pkg } from '../config/funnel.config';
 import { initiatePayTodayPayment } from '../lib/payment';
@@ -22,6 +23,7 @@ type Props = {
   lead: { firstName: string; email: string } | null;
   leadId?: string | null;
   onBack: () => void;
+  onPaymentSuccess: () => void;
 };
 
 const COUNTRIES = [
@@ -30,7 +32,13 @@ const COUNTRIES = [
   'United Arab Emirates', 'Saudi Arabia', 'Singapore', 'Malaysia', 'Other',
 ];
 
-export default function CheckoutPage({ pkg, lead, leadId, onBack }: Props) {
+export default function CheckoutPage({
+  pkg,
+  lead,
+  leadId,
+  onBack,
+  onPaymentSuccess,
+}: Props) {
   const cfg = funnelConfig.checkout;
   const [form, setForm] = useState({
     fullName: lead?.firstName ?? '',
@@ -146,18 +154,50 @@ export default function CheckoutPage({ pkg, lead, leadId, onBack }: Props) {
   if (status === 'success') {
     return (
       <main className="flex min-h-screen items-center justify-center bg-navy-950 bg-grain p-6">
-        <div className="w-full max-w-md rounded-3xl border border-gold-500/30 bg-gradient-to-b from-navy-800 to-navy-950 p-8 text-center shadow-deep animate-scaleIn">
+        <div className="w-full max-w-lg rounded-3xl border border-gold-500/30 bg-gradient-to-b from-navy-800 to-navy-950 p-8 text-center shadow-deep animate-scaleIn sm:p-10">
           <div className="mx-auto mb-5 flex h-16 w-16 items-center justify-center rounded-full bg-gold-500/15 text-gold-300 animate-pulseGlow">
             <Check className="h-8 w-8" />
           </div>
-          <h1 className="font-display text-2xl font-extrabold text-white">Redirecting to secure payment…</h1>
-          <p className="mt-3 text-sm text-white/65">
-            Your order for <strong className="text-gold-300">{pkg.name}</strong> ({pkg.priceLabel}) is ready.
-            In production you would be redirected to the payment provider now.
+
+          <p className="eyebrow">Order prepared</p>
+
+          <h1 className="mt-3 font-display text-3xl font-extrabold text-white">
+            Your member access is ready
+          </h1>
+
+          <p className="mt-4 text-sm leading-7 text-white/65">
+            Your order for{' '}
+            <strong className="text-gold-300">
+              {pkg.name}
+            </strong>{' '}
+            ({pkg.priceLabel}) has been prepared successfully.
           </p>
-          <div className="mt-6 flex items-center justify-center gap-2 text-xs text-white/45">
+
+          <div className="mt-6 rounded-2xl border border-white/10 bg-white/5 p-4 text-left">
+            <p className="text-sm font-bold text-white">
+              Preview mode
+            </p>
+
+            <p className="mt-1 text-xs leading-6 text-white/50">
+              The real payment provider and automatic account
+              activation will be connected later. For now, continue
+              to the member dashboard to test the complete customer
+              experience.
+            </p>
+          </div>
+
+          <button
+            type="button"
+            onClick={onPaymentSuccess}
+            className="btn-gold-lg premium-button mt-7 w-full"
+          >
+            Enter member dashboard
+            <ArrowRight className="h-5 w-5" />
+          </button>
+
+          <div className="mt-5 flex items-center justify-center gap-2 text-xs text-white/45">
             <Lock className="h-3.5 w-3.5" />
-            256-bit secure checkout
+            Secure member-access preview
           </div>
         </div>
       </main>
